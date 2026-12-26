@@ -92,7 +92,8 @@ a:focus-visible { outline: 3px solid var(--due); outline-offset: 3px; }
 .intro { display: flex; flex-wrap: wrap; align-items: center; gap: 36px 64px; padding-block: clamp(24px, 4vw, 48px) clamp(36px, 5vw, 64px); }
 .intro > * { flex: 1 1 320px; min-width: 0; }
 h1 { margin-bottom: 24px; font-weight: 800; font-size: clamp(56px, 8.4vw, 108px); line-height: .92; letter-spacing: -.01em; text-wrap: balance; }
-.lead { max-width: 30em; font-size: 21px; }
+.lead { font-weight: 600; font-size: 28px; line-height: 1.3; }
+.what { margin-top: 14px; color: var(--muted); font-size: 21px; }
 
 .month { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border: solid var(--line); border-width: 1px 0 0 1px; background: var(--band); font-weight: 500; font-size: clamp(28px, 3.4vw, 42px); line-height: 1; }
 .month span { position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: 8 / 7; border: solid var(--line); border-width: 0 1px 1px 0; }
@@ -101,7 +102,9 @@ h1 { margin-bottom: 24px; font-weight: 800; font-size: clamp(56px, 8.4vw, 108px)
 
 h2 { font-weight: 800; font-size: clamp(44px, 5vw, 64px); line-height: 1; }
 .dates { padding-bottom: clamp(48px, 6vw, 80px); }
-.dates dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 28px 48px; margin-top: 20px; }
+.dates dl { display: grid; gap: 28px 40px; margin-top: 20px; }
+@media (min-width: 600px) { .dates dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1080px) { .dates dl { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .dates dt { margin-bottom: 4px; color: var(--due); font-weight: 800; font-size: 38px; line-height: 1; }
 
 .services { padding-block: clamp(48px, 6vw, 80px); background: var(--band); }
@@ -129,7 +132,8 @@ h2 { font-weight: 800; font-size: clamp(44px, 5vw, 64px); line-height: 1; }
   <section class="wrap intro">
     <div>
       <h1>14-о и 25-о число идват всеки месец</h1>
-      <p class="lead">Мариболи поема счетоводството, заплатите и годишните отчети на фирми и следи данъчните им срокове.</p>
+      <p class="lead">За вас са просто дати.<br>За нас са срокове.</p>
+      <p class="what">Счетоводство, заплати и годишни отчети за фирми.</p>
     </div>
     <div class="month" role="img" aria-label="Календар на един месец с оградени в червено 14-о и 25-о число">
       <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
@@ -145,15 +149,19 @@ h2 { font-weight: 800; font-size: clamp(44px, 5vw, 64px); line-height: 1; }
     <dl>
       <div>
         <dt>14-о число</dt>
-        <dd>Декларация и дневници по ДДС за предходния месец</dd>
+        <dd>Декларация и дневници по ДДС</dd>
       </div>
       <div>
         <dt>25-о число</dt>
-        <dd>Осигуровки и данък върху заплатите за предходния месец</dd>
+        <dd>Осигуровки и данък върху заплатите</dd>
       </div>
       <div>
         <dt>30 юни</dt>
-        <dd>Годишна декларация и корпоративен данък за предходната година</dd>
+        <dd>Годишна декларация и корпоративен данък</dd>
+      </div>
+      <div>
+        <dt>30 септември</dt>
+        <dd>Публикуване на годишния финансов отчет в Търговския регистър</dd>
       </div>
     </dl>
   </section>
